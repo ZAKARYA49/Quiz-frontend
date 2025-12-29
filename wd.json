@@ -1,0 +1,137 @@
+{
+  "title": "World Geography Challenge",
+  "level": "Medium",
+  "description": "Test your knowledge about countries, capitals, and landmarks around the world",
+  "questions": [
+    {
+      "text": "Paris is the capital of France.",
+      "type": "truefalse",
+      "score": 5,
+      "choices": [
+        {
+          "text": "True",
+          "correct": true
+        },
+        {
+          "text": "False",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "text": "What is the largest continent by land area?",
+      "type": "single",
+      "score": 10,
+      "choices": [
+        {
+          "text": "Africa",
+          "correct": false
+        },
+        {
+          "text": "Asia",
+          "correct": true
+        },
+        {
+          "text": "North America",
+          "correct": false
+        },
+        {
+          "text": "Europe",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "text": "Mount Everest is located in Nepal.",
+      "type": "truefalse",
+      "score": 5,
+      "choices": [
+        {
+          "text": "True",
+          "correct": true
+        },
+        {
+          "text": "False",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "text": "Which of the following countries are in South America?",
+      "type": "multiple",
+      "score": 15,
+      "choices": [
+        {
+          "text": "Brazil",
+          "correct": true
+        },
+        {
+          "text": "Argentina",
+          "correct": true
+        },
+        {
+          "text": "Mexico",
+          "correct": false
+        },
+        {
+          "text": "Chile",
+          "correct": true
+        },
+        {
+          "text": "Spain",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "text": "What is the capital of Japan?",
+      "type": "single",
+      "score": 10,
+      "choices": [
+        {
+          "text": "Seoul",
+          "correct": false
+        },
+        {
+          "text": "Beijing",
+          "correct": false
+        },
+        {
+          "text": "Tokyo",
+          "correct": true
+        },
+        {
+          "text": "Bangkok",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "text": "Which of these are European countries?",
+      "type": "multiple",
+      "score": 15,
+      "choices": [
+        {
+          "text": "Germany",
+          "correct": true
+        },
+        {
+          "text": "Australia",
+          "correct": false
+        },
+        {
+          "text": "Italy",
+          "correct": true
+        },
+        {
+          "text": "Canada",
+          "correct": false
+        },
+        {
+          "text": "Norway",
+          "correct": true
+        }
+      ]
+    }
+  ]
+}

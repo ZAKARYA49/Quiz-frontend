@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#000000" />
+    <meta
+      name="description"
+      content="Interactive quiz application built with React and TypeScript"
+    />
+    <title>Quiz App</title>
+  </head>
+  <body>
+    <noscript>You need to enable JavaScript to run this app.</noscript>
+    <div id="root"></div>
+    <script>
+      // Make sample quiz available for download
+      window.addEventListener('DOMContentLoaded', () => {
+        const sampleQuiz = {
+          "title": "General Knowledge Quiz",
+          "level": "Medium",
+          "description": "Test your knowledge across various topics including science, history, and geography!",
+          "questions": [
+            {
+              "text": "The Earth revolves around the Sun.",
+              "type": "truefalse",
+              "score": 5,
+              "choices": [
+                { "text": "True", "correct": true },
+                { "text": "False", "correct": false }
+              ]
+            },
+            {
+              "text": "What is the capital of France?",
+              "type": "single",
+              "score": 10,
+              "choices": [
+                { "text": "London", "correct": false },
+                { "text": "Berlin", "correct": false },
+                { "text": "Paris", "correct": true },
+                { "text": "Madrid", "correct": false }
+              ]
+            },
+            {
+              "text": "Which of the following are programming languages? (Select all that apply)",
+              "type": "multiple",
+              "score": 15,
+              "choices": [
+                { "text": "Python", "correct": true },
+                { "text": "HTML", "correct": false },
+                { "text": "JavaScript", "correct": true },
+                { "text": "CSS", "correct": false },
+                { "text": "Java", "correct": true }
+              ]
+            }
+          ]
+        };
+        
+        // Handle sample quiz download
+        document.addEventListener('click', (e) => {
+          const target = e.target;
+          if (target && target.getAttribute('href') === '/sample-quiz.json') {
+            e.preventDefault();
+            const blob = new Blob([JSON.stringify(sampleQuiz, null, 2)], { type: 'application/json' });
+            const url = URL.createObjectURL(blob);
+            const a = document.createElement('a');
+            a.href = url;
+            a.download = 'sample-quiz.json';
+            a.click();
+            URL.revokeObjectURL(url);
+          }
+        });
+      });
+    </script>
+  </body>
+</html>

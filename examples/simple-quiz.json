@@ -1,0 +1,102 @@
+{
+  "title": "Simple Knowledge Quiz",
+  "level": "Easy",
+  "description": "A simple quiz with basic questions",
+  "questions": [
+    {
+      "text": "The Earth is flat.",
+      "type": "truefalse",
+      "score": 5,
+      "choices": [
+        {
+          "text": "True",
+          "correct": false
+        },
+        {
+          "text": "False",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "text": "What is 2 + 2?",
+      "type": "single",
+      "score": 10,
+      "choices": [
+        {
+          "text": "3",
+          "correct": false
+        },
+        {
+          "text": "4",
+          "correct": true
+        },
+        {
+          "text": "5",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "text": "Which of these are programming languages?",
+      "type": "multiple",
+      "score": 15,
+      "choices": [
+        {
+          "text": "Python",
+          "correct": true
+        },
+        {
+          "text": "HTML",
+          "correct": false
+        },
+        {
+          "text": "Java",
+          "correct": true
+        },
+        {
+          "text": "CSS",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "text": "The Sun rises in the East.",
+      "type": "truefalse",
+      "score": 5,
+      "choices": [
+        {
+          "text": "True",
+          "correct": true
+        },
+        {
+          "text": "False",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "text": "What is the capital of France?",
+      "type": "single",
+      "score": 10,
+      "choices": [
+        {
+          "text": "London",
+          "correct": false
+        },
+        {
+          "text": "Berlin",
+          "correct": false
+        },
+        {
+          "text": "Paris",
+          "correct": true
+        },
+        {
+          "text": "Madrid",
+          "correct": false
+        }
+      ]
+    }
+  ]
+}

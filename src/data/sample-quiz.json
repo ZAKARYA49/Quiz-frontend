@@ -1,0 +1,112 @@
+{
+  "title": "General Knowledge Quiz",
+  "level": "Medium",
+  "description": "Test your knowledge across various topics including science, history, and geography!",
+  "questions": [
+    {
+      "text": "The Earth revolves around the Sun.",
+      "type": "truefalse",
+      "score": 5,
+      "choices": [
+        { "text": "True", "correct": true },
+        { "text": "False", "correct": false }
+      ]
+    },
+    {
+      "text": "What is the capital of France?",
+      "type": "single",
+      "score": 10,
+      "choices": [
+        { "text": "London", "correct": false },
+        { "text": "Berlin", "correct": false },
+        { "text": "Paris", "correct": true },
+        { "text": "Madrid", "correct": false }
+      ]
+    },
+    {
+      "text": "Which of the following are programming languages? (Select all that apply)",
+      "type": "multiple",
+      "score": 15,
+      "choices": [
+        { "text": "Python", "correct": true },
+        { "text": "HTML", "correct": false },
+        { "text": "JavaScript", "correct": true },
+        { "text": "CSS", "correct": false },
+        { "text": "Java", "correct": true }
+      ]
+    },
+    {
+      "text": "The Great Wall of China is visible from space with the naked eye.",
+      "type": "truefalse",
+      "score": 5,
+      "choices": [
+        { "text": "True", "correct": false },
+        { "text": "False", "correct": true }
+      ]
+    },
+    {
+      "text": "Who painted the Mona Lisa?",
+      "type": "single",
+      "score": 10,
+      "choices": [
+        { "text": "Vincent van Gogh", "correct": false },
+        { "text": "Leonardo da Vinci", "correct": true },
+        { "text": "Pablo Picasso", "correct": false },
+        { "text": "Michelangelo", "correct": false }
+      ]
+    },
+    {
+      "text": "Which of these are planets in our solar system? (Select all that apply)",
+      "type": "multiple",
+      "score": 15,
+      "choices": [
+        { "text": "Mars", "correct": true },
+        { "text": "Pluto", "correct": false },
+        { "text": "Venus", "correct": true },
+        { "text": "Europa", "correct": false },
+        { "text": "Jupiter", "correct": true }
+      ]
+    },
+    {
+      "text": "Water boils at 100 degrees Celsius at sea level.",
+      "type": "truefalse",
+      "score": 5,
+      "choices": [
+        { "text": "True", "correct": true },
+        { "text": "False", "correct": false }
+      ]
+    },
+    {
+      "text": "What is the largest ocean on Earth?",
+      "type": "single",
+      "score": 10,
+      "choices": [
+        { "text": "Atlantic Ocean", "correct": false },
+        { "text": "Indian Ocean", "correct": false },
+        { "text": "Arctic Ocean", "correct": false },
+        { "text": "Pacific Ocean", "correct": true }
+      ]
+    },
+    {
+      "text": "Which of the following are primary colors? (Select all that apply)",
+      "type": "multiple",
+      "score": 15,
+      "choices": [
+        { "text": "Red", "correct": true },
+        { "text": "Green", "correct": false },
+        { "text": "Blue", "correct": true },
+        { "text": "Yellow", "correct": true },
+        { "text": "Purple", "correct": false }
+      ]
+    },
+    {
+      "text": "The human body has 206 bones.",
+      "type": "truefalse",
+      "score": 5,
+      "choices": [
+        { "text": "True", "correct": true },
+        { "text": "False", "correct": false }
+      ]
+    }
+  ]
+}

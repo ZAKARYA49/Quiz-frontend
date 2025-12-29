@@ -1,0 +1,39 @@
+{
+  "title": "JavaScript Fundamentals Quiz",
+  "level": "Easy",
+  "description": "Test your knowledge of JavaScript basics and core concepts.",
+  "questions": [
+    {
+      "text": "JavaScript is a compiled language.",
+      "type": "truefalse",
+      "score": 5,
+      "choices": [
+        { "text": "True", "correct": false },
+        { "text": "False", "correct": true }
+      ]
+    },
+    {
+      "text": "Which keyword is used to declare a constant in JavaScript?",
+      "type": "single",
+      "score": 10,
+      "choices": [
+        { "text": "var", "correct": false },
+        { "text": "let", "correct": false },
+        { "text": "const", "correct": true },
+        { "text": "static", "correct": false }
+      ]
+    },
+    {
+      "text": "Which of the following are JavaScript data types? (Select all that apply)",
+      "type": "multiple",
+      "score": 15,
+      "choices": [
+        { "text": "String", "correct": true },
+        { "text": "Number", "correct": true },
+        { "text": "Character", "correct": false },
+        { "text": "Boolean", "correct": true },
+        { "text": "Integer", "correct": false }
+      ]
+    }
+  ]
+}
